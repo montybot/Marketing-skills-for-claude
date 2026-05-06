@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "perplexity": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-perplexity"],
+      "env": {
+        "PERPLEXITY_API_KEY": "VOTRE_CLE_API_PERPLEXITY"
+      }
+    }
+  }
+}
